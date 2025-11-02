@@ -1,0 +1,50 @@
+/* Custom Icons */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.icon-star {
+  color: var(--warning-color);
+}
+
+.icon-restaurant {
+  color: var(--primary-color);
+}
+
+.icon-review {
+  color: var(--success-color);
+}
+
+.icon-user {
+  color: var(--info-color);
+}
+
+/* Custom Icon Animations */
+.icon-spin {
+  animation: icon-spin 2s linear infinite;
+}
+
+@keyframes icon-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.icon-bounce {
+  animation: icon-bounce 2s infinite;
+}
+
+@keyframes icon-bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
